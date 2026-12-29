@@ -1,0 +1,18 @@
+{
+    "type": "xiao-gapin-pgt",
+    "target": "esp32s3",
+    "builds": [
+        {
+            "name": "xiao-gapin-pgt",
+            "sdkconfig_append": [
+                "CONFIG_ESPTOOLPY_FLASHSIZE_8MB=y",
+                "CONFIG_PARTITION_TABLE_CUSTOM_FILENAME=\"partitions/v2/8m.csv\"",
+                "CONFIG_ESP_CONSOLE_USB_SERIAL_JTAG=y",
+                "CONFIG_LV_FONT_MONTSERRAT_48=y",
+                "CONFIG_LV_FONT_MONTSERRAT_14=y",
+                "CONFIG_LV_FONT_MONTSERRAT_16=y",
+                "CONFIG_LV_FONT_MONTSERRAT_28=y"
+            ]
+        }
+    ]
+}
