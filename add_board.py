@@ -30,3 +30,4 @@ block = [re.sub(r'set\((BOARD_DIR|BOARD_TYPE)\s+[^)]*\)', r'set(\1 "xiao-gapin-p
 lines[end:end] = ["elseif(CONFIG_BOARD_TYPE_XIAO_GAPIN_PGT)\n"] + block
 c.write_text("".join(lines), encoding="utf-8")
 print("board terdaftar")
+c.write_text(c.read_text() + "\ntarget_link_libraries(${COMPONENT_LIB} PRIVATE idf::esp_http_client idf::mbedtls)\n")
